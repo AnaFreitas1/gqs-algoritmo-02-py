@@ -48,3 +48,8 @@ Resultado: 10.0 * 5.0 = 50.0
 - Ana Carolina de Sousa Freitas - @AnaFreitas1 - 325132932
 
 **Atividade 2 da disciplina de Gestão e Qualidade de Software.**
+
+
+
+
+
