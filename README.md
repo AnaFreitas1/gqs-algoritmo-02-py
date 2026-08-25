@@ -1,4 +1,4 @@
-# Calculadora Básic
+# Calculadora Básica
 Uma calculadora simples feita em Python que realiza as quatro operações básicas: adição, subtração, multiplicação e divisão.
 ## Pré-requisitos
 É necessário ter o **Python 3** instalado.
